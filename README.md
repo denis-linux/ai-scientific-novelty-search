@@ -1,4 +1,7 @@
 # algorithmic-ai
+
+## ГЛАВНЫЙ МЕТОД / PRIMARY THESIS GENERATOR — RCG/1
+**Сначала комбинируй 200+ готовых исследований, затем отбирай по новизне, собственному вкладу и требованиям степени.** [Основной метод](PRIMARY-THESIS-GENERATOR.md) · [ALG-0089](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0089.json). Применять по умолчанию для генерации тем магистерских, кандидатских и докторских работ; статус seed_unvalidated.
 AI that traces concepts back to their origins and turns documented steps into reusable algorithms and research methods.
 
 ## CDMM/1 — cross-domain mechanism matching
