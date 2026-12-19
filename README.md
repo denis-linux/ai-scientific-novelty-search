@@ -1,5 +1,8 @@
 # algorithmic-ai
 
+**RCP/1 — продолжение незавершённой науки (приоритетный принцип Дениса, 19.12.2026).** НЕ СОЗДАВАЙ НАУЧНУЮ РАБОТУ С НУЛЯ. Найди, где наука остановилась, и продолжи её с помощью ИИ. Любая работа → все обнаруженные релевантные продолжения (приоритет — незавершённые направления и работы умерших исследователей) → последний подтверждённый результат → ИИ: следующая итерация → независимая проверка новизны и гипотезы → повтор. [Методология](https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md) · [Алгоритм](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). Гипотеза метода, не гарантия открытия.
+
+
 ## ГЛАВНЫЙ МЕТОД / PRIMARY THESIS GENERATOR — RCG/1
 **Сначала комбинируй 200+ готовых исследований, затем отбирай по новизне, собственному вкладу и требованиям степени.** [Основной метод](PRIMARY-THESIS-GENERATOR.md) · [ALG-0089](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0089.json). Применять по умолчанию для генерации тем магистерских, кандидатских и докторских работ; статус seed_unvalidated.
 AI that traces concepts back to their origins and turns documented steps into reusable algorithms and research methods.
