@@ -1,5 +1,8 @@
 # algorithmic-ai
 
+## RCP-QA/1 — AI-readable research continuation
+**Статья → вопросы → ответы с доказательствами и зависимостями → checkpoint → следующая проверяемая итерация.** [Готовый пример Перельмана](https://github.com/denis-linux/ai-scientific-novelty-search/blob/main/examples/perelman-qa-checkpoint.md) · [Методология](https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md#rcp-qa1--научная-работа-как-продолжимый-вопросно-ответный-опыт-20122026) · [ALG-0018](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). Прототип, эффективность не измерена; продолжать с P15.
+
 **RCP/1 — продолжение незавершённой науки (приоритетный принцип Дениса, 19.12.2026).** НЕ СОЗДАВАЙ НАУЧНУЮ РАБОТУ С НУЛЯ. Найди, где наука остановилась, и продолжи её с помощью ИИ. Любая работа → все обнаруженные релевантные продолжения (приоритет — незавершённые направления и работы умерших исследователей) → последний подтверждённый результат → ИИ: следующая итерация → независимая проверка новизны и гипотезы → повтор. [Методология](https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md) · [Алгоритм](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). Гипотеза метода, не гарантия открытия.
 
 
